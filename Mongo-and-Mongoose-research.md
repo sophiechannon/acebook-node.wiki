@@ -13,3 +13,5 @@ Put your research about MongoDB and Mongoose here
 ## Mongoose:
 
 [FreeCodeCamp Mongoose](https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/)
+
+[Why use Mongoose and not MongoDB directly?](https://stackoverflow.com/questions/18531696/why-should-we-use-mongoose-odm-instead-of-using-directly-mongodb-with-mongodb-dr)
